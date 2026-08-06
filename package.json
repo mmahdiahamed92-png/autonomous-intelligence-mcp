@@ -1,0 +1,23 @@
+{
+  "name": "autonomousintelligence-mcp",
+  "version": "0.1.1",
+  "mcpName": "io.github.mmahdiahamed92-png/autonomous-intelligence",
+  "description": "MCP server for the Autonomous Intelligence agent execution rail — non-custodial multi-chain token swaps, rug-gate safety checks, and gem discovery. Discovery tools are keyless; swap execution uses a self-serve key and is non-custodial (your key never leaves your environment).",
+  "type": "module",
+  "bin": { "autonomousintelligence-mcp": "index.js" },
+  "main": "index.js",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  },
+  "scripts": { "test": "node --test \"**/*.test.js\"", "start": "node index.js" },
+  "files": ["index.js", "tools.js", "server.json", "README.md"],
+  "keywords": ["mcp", "modelcontextprotocol", "ai-agent", "agent", "crypto", "defi", "dex", "solana", "swap", "non-custodial", "token-safety", "rug-check", "web3", "trading"],
+  "license": "MIT",
+  "author": "Autonomous Intelligence (https://autonomousintelligence.io)",
+  "homepage": "https://autonomousintelligence.io/docs#agents",
+  "repository": { "type": "git", "url": "git+https://github.com/mmahdiahamed92-png/autonomous-intelligence-mcp.git" },
+  "bugs": { "url": "https://github.com/mmahdiahamed92-png/autonomous-intelligence-mcp/issues" },
+  "publishConfig": { "access": "public" }
+}
