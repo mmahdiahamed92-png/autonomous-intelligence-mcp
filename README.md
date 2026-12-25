@@ -1,5 +1,7 @@
 # autonomousintelligence-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mmahdiahamed92-png-autonomous-intelligence-mcp-609a9780/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mmahdiahamed92-png-autonomous-intelligence-mcp-609a9780)
+
 MCP server for **Autonomous Intelligence** — the non-custodial, rug-gated crypto action layer for AI agents. Give any MCP client (Claude, Cursor, ChatGPT, …) the power to discover, safety-check, quote and execute multi-chain token swaps.
 
 - **Non-custodial:** `build_swap` returns an *unsigned* transaction; your agent signs it locally with the user's own wallet; `submit_swap` only ever receives an already-signed tx. **Keys never leave your environment.**
